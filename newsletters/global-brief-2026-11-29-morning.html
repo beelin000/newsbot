@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e1211">
+<meta name="description" content="全球要闻简报｜2026年11月29日早报">
+<title>早报 · 2026年11月29日｜全球要闻简报</title>
+<style>
+/* newsbot-theme: investor-dark-v1 */
+:root {
+  --bg: #0e1211;
+  --bg-card: #151c1a;
+  --card: #151c1a;
+  --text: #e6ebe8;
+  --muted: #8b968f;
+  --border: #24302c;
+  --accent: #7eb68d;
+  --accent-soft: rgba(126, 182, 141, 0.12);
+  --accent-dim: #3d5c4a;
+  --why: #a8c4b0;
+  --chip: #141a18;
+  --header-bg: rgba(14, 18, 17, 0.94);
+  --shadow: none;
+  --top-btn: #7eb68d;
+  --top-btn-fg: #0e1211;
+  --measure: 42rem;
+  --page-pad: 1rem;
+  --radius: 6px;
+}
+@media (min-width: 768px) {
+  :root { --measure: 52rem; --page-pad: 1.5rem; }
+}
+@media (min-width: 1100px) {
+  :root { --measure: 60rem; --page-pad: 2rem; }
+  body { font-size: 18px; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: ui-sans-serif, system-ui, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 17px; line-height: 1.75; color: var(--text); background: var(--bg);
+  padding: 0 env(safe-area-inset-right,0) calc(5rem + env(safe-area-inset-bottom,0)) env(safe-area-inset-left,0);
+  text-wrap: pretty;
+}
+a { color: var(--accent); word-break: break-word; }
+.wrap { width: min(100%, var(--measure)); margin: 0 auto; padding: 0 var(--page-pad); }
+.site-header { position: sticky; top: 0; z-index: 40; background: var(--header-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding-top: env(safe-area-inset-top,0); }
+.site-header .inner { width: min(100%, var(--measure)); margin: 0 auto; padding: .75rem var(--page-pad) .5rem; }
+.kicker { font-size: .75rem; color: var(--muted); margin: 0 0 .15rem; }
+.site-header h1 { margin: 0; font-size: 1.25rem; line-height: 1.35; font-weight: 700; }
+.meta { margin: .35rem 0 0; font-size: .85rem; color: var(--muted); }
+.chip-nav { position: sticky; top: calc(env(safe-area-inset-top,0) + 4.7rem); z-index: 30; background: var(--header-bg); border-bottom: 1px solid var(--border); }
+.chip-scroll { width: min(100%, var(--measure)); margin: 0 auto; display: flex; gap: .5rem; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: .55rem var(--page-pad); flex-wrap: nowrap; }
+.chip-scroll::-webkit-scrollbar { display: none; }
+.chip-scroll a { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 .95rem; border-radius: var(--radius); border: 1px solid var(--border); background: var(--chip); color: var(--text); text-decoration: none; font-size: .92rem; font-weight: 600; white-space: nowrap; }
+.chip-scroll a:hover { color: var(--accent); border-color: var(--accent-dim); background: var(--accent-soft); }
+section { scroll-margin-top: calc(env(safe-area-inset-top,0) + 8.4rem); margin: 1.25rem 0 1.75rem; }
+.section-title { margin: 0 0 .75rem; font-size: 1.15rem; font-weight: 750; color: var(--accent); }
+.bullets { margin: 0; padding-left: 1.15rem; } .bullets li { margin: .4rem 0; }
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin: 0 0 .85rem; }
+.card h3 { margin: 0 0 .45rem; font-size: 1.08rem; line-height: 1.4; font-weight: 700; }
+.why { margin: 0 0 .55rem; font-size: .92rem; color: var(--why); font-weight: 600; }
+.summary p { margin: 0 0 .55rem; } .summary p:last-child { margin-bottom: 0; }
+details.sources { margin-top: .65rem; border-top: 1px dashed var(--border); padding-top: .35rem; }
+details.sources summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; font-size: .9rem; font-weight: 600; color: var(--accent); }
+details.sources summary::-webkit-details-marker { display: none; }
+.sources ol { margin: .25rem 0 .5rem; padding-left: 1.2rem; font-size: .9rem; }
+.tag { display: inline-block; font-size: .75rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: .1rem .45rem; border-radius: 4px; margin-right: .35rem; }
+.note { margin: 1rem 0 0; padding: .85rem 1rem; background: var(--accent-soft); border-radius: var(--radius); font-size: .9rem; color: var(--muted); }
+.footer { margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .85rem; color: var(--muted); }
+#top-btn { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom,0)); width: 44px; height: 44px; border-radius: var(--radius); border: none; background: var(--top-btn); color: var(--top-btn-fg); font-size: .85rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; z-index: 50; }
+.lib-link { display: inline-flex; align-items: center; min-height: 36px; margin: 0 0 .35rem; padding: 0 .7rem; border: 1px solid var(--accent-dim); border-radius: var(--radius); background: var(--accent-soft); color: var(--accent); text-decoration: none; font-size: .82rem; font-weight: 650; }
+.lib-link:hover { border-color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="top"></div>
+<header class="site-header"><div class="inner">
+  <a class="lib-link" href="../index.html">简报库</a>
+  <p class="kicker">全球要闻简报</p>
+  <h1>早报 · 2026年11月29日</h1>
+  <p class="meta">生成 07:40（亚洲/上海）· 覆盖约过去12小时并补录周六 · 10条主稿</p>
+</div></header>
+<nav class="chip-nav" aria-label="栏目导航"><div class="chip-scroll">
+  <a href="#highlights">要点</a><a href="#finance">财经</a><a href="#military">军事</a><a href="#tech">科技</a><a href="#politics">政治</a><a href="#watch">关注</a>
+</div></nav>
+<main class="wrap">
+  <p class="note">前一期为11月28日早报（28日晚报未出现在本检出）。已覆盖议题仅在有实质进展时以【更新】收录。本日主轴：台湾九合一国民党11、民进党10，核公投同意743万通过；乌克兰27–28日官方162机、10死55伤；台海27–28日官方33机/8舰；OPEC+周日21:00上海才开。本日为周日，亚太与美国现金盘均休。</p>
+  <section id="highlights"><h2 class="section-title">今日要点</h2><ul class="bullets">
+    <li><span class="tag">新</span>台湾九合一非正式结果：国民党11席、民进党10席、无党籍1席。六都3–3，台中翻转。核公投同意7,434,677、不同意4,557,768，占选举权人37.17%。中选会12月4日审定。通过不自动重启核电。</li>
+    <li><span class="tag">更新</span>乌克兰27–28日官方：162架无人机（74架喷气式），防空141架，13处击中。全境至少10死55伤，尼任7死。周六白天基辅1死5伤，属未公布的28–29日窗口。</li>
+    <li><span class="tag">更新</span>台海27–28日官方：共机33架次（27架次越中线），共舰8艘、公务船4艘。周五30/26已进这张表。月累计300机/254艘。28–29日窗口未公布。</li>
+    <li><span class="tag">更新</span>胡塞周六声称打击利雅得机场、吉赞、两座电站。联军拦截朝利雅得巡航弹、朝舒盖格弹道。吉赞周四1名工人死亡未改写。</li>
+    <li><span class="tag">新</span>美军击瘫太平洋射手号推进，累计6艘失能、158艘改道。哈塔米称霍尔木兹继续关到条件满足。塔亚尼：科威特调查称无人机伊朗制造。</li>
+    <li><span class="tag">新</span>彭博：上海长三角项目出现GB300 NVL72与GB200，与Alice Huang关联。12月1日众院闭门约谈未改写。英伟达仍150.49美元。</li>
+    <li><span class="tag">更新</span>OPEC+周日约21:00上海开会，料维持2027年一季度配额。布伦特仍95.44美元。周末现金盘空。比特币约59,300美元。</li>
+    <li><span class="tag">新</span>泽连斯基BBC：称特朗普称普京「朋友」奇怪，爱国者拦截弹延误「就是人命」。阿拉斯加重计窗口周六截止，沙利文已承认败选。</li>
+  </ul></section>
+  <section id="finance"><h2 class="section-title">财经</h2>
+    <article class="card"><h3><span class="tag">更新</span>周日这格是空的；95.44没有把周日那张配额表写成已经开</h3>
+      <p class="why">为何重要：美国与亚太现金盘均休。OPEC+那张2027年一季度表要到今天21:00上海才开。周五结算没有被周末改写。</p>
+      <div class="summary"><p>周五仍是最后收盘：道指50,774.94，标普7,297.49，纳指24,129.50。周线标普+5.6%。英伟达150.49美元，Anthropic 91.88美元。VIX 23.81。十年期约4.94%。FedWatch 12月加息约97%。日经58,711.11，台湾加权39,308.08，韩国综指4,915.68。布伦特95.44美元，WTI 83.08美元。比特币约59,300美元，现货黄金约3,645美元。OPEC+周日约13:00 GMT开会，知情人士料至少维持一季度配额；伊拉克、哈萨克斯坦产能评估仍在争。霍尔木兹通航约战前54%。美期货周日18:00 ET才重新开出。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html">CNBC / 布伦特95.44</a></li>
+        <li><a href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html">CNBC / 过剩预期与霍尔木兹</a></li>
+        <li><a href="https://www.kitco.com/news/off-the-wire/2026-11-26/opec-likely-roll-over-oil-output-targets-q1-capacity-disputes-persist">Reuters / OPEC+料维持一季度</a></li>
+        <li><a href="https://www.iranintl.com/en/202611280097">Iran International / 初步协议维持配额</a></li>
+        <li><a href="https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613">AP / 周五美股与周线</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="military"><h2 class="section-title">军事</h2>
+    <article class="card"><h3><span class="tag">更新</span>162机把10死写进27–28日；基辅白天那一格还没挂上08:00</h3>
+      <p class="why">为何重要：27–28日官方窗口已经对上。周六白天基辅那一击要进28–29日窗口，截稿时08:00还没出。</p>
+      <div class="summary"><p>27日夜至28日：162架无人机（74架喷气式），防空击落或压制141架（含54架喷气式），13处遭击中。全境至少10死55伤，尼任企业7死7伤。周六白天基辅索洛缅斯基区1死5伤（含5岁、17岁），克利奇科称关键基础设施被击中。28–29日官方窗口截稿未出。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html">Ukrinform / 162机、141击落</a></li>
+        <li><a href="https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/">Kyiv Independent / 10死55伤、尼任7死</a></li>
+        <li><a href="https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/">Kyiv Independent / 基辅白天1死5伤</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>胡塞把机场写成声称；舒盖格写成拦截，不是已经炸开</h3>
+      <p class="why">为何重要：声称是胡塞的嘴。拦截是联军的嘴。死亡表仍是周四那名尼泊尔籍工人。</p>
+      <div class="summary"><p>胡塞周六称48小时内打击利雅得哈立德国王国际机场、吉赞炼厂、南部两座电站、哈维耶气厂。联军称拦截朝利雅得巡航导弹、朝舒盖格弹道导弹，残骸无平民伤亡。吉赞周四1死、部分停工未改写。拉斯塔努拉阿美仍未报产能。亚丁仍约60公里。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/">Reuters / 胡塞称打击利雅得机场</a></li>
+        <li><a href="https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-jazan-refinery-and-two-power">Middle East Eye / 吉赞与两座电站</a></li>
+        <li><a href="https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran">Al Jazeera / 联军拦截</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">新</span>太平洋射手号把推进写成打瘫；六艘没有把海峡写成已经开</h3>
+      <p class="why">为何重要：失能一艘货轮不是开峡。哈塔米周六把「继续关」又说了一遍。</p>
+      <div class="summary"><p>CENTCOM称周四在阿曼湾以精确弹药击中帕劳籍太平洋射手号船尾，推进失效、船员无伤。累计6艘拒不服从被失能、158艘合规改道。哈塔米周六称霍尔木兹将继续关闭直到条件满足。JMIC威胁仍为SEVERE。伊朗七条未改写。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran">CENTCOM / 太平洋射手号、6艘失能</a></li>
+        <li><a href="https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375">AP / 美军再失能一艘冲封锁商船</a></li>
+        <li><a href="https://www.iranintl.com/en/202611282694">Iran International / 哈塔米：继续关</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>塔亚尼把伊朗造写进调查；发射地仍是否认</h3>
+      <p class="why">为何重要：伊朗制造是调查的嘴，不是德黑兰承认的出击令。联合调查仍是提议。</p>
+      <div class="summary"><p>意大利外长塔亚尼周五称，科威特调查显示致2名意籍技师死亡的无人机在伊朗制造。阿拉格希否认从伊朗发射，提议联合调查。科威特周五召见伊朗大使递交抗议。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.iranintl.com/en/202611270345">Iran International / 塔亚尼：无人机伊朗制造</a></li>
+        <li><a href="https://www.ansa.it/english/news/2026/11/26/tajani-speaks-with-araghchi-iran-denies-involvement-ready-for-joint_6c5271d0-2164-4b80-b925-e7363a2e3892.html">ANSA / 阿拉格希否认从伊朗发射</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>台海27–28日官方33机/8舰/4船；周五30架次已经挂上</h3>
+      <p class="why">为何重要：周五白天联合巡航已计入27–28日官方窗口。投票日当天的28–29日06:00表截稿未出。</p>
+      <div class="summary"><p>27日6时至28日6时：共机33架次、共舰8艘、公务船4艘，27架次越中线进入北/中/西南/东部。月累计300机/254艘。28–29日完整窗口截稿未公布。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.mnd.gov.tw/en/news/plaact/88366">台湾国防部英文通报（27–28日窗口）</a></li>
+        <li><a href="https://www.mnd.gov.tw/en/Publication/88365">国防部中文通报 / 33机27越中线</a></li>
+        <li><a href="https://www.taiwannews.com.tw/news/6481971">台湾英文新闻 / 月累计300机254艘</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="tech"><h2 class="section-title">科技</h2>
+    <article class="card"><h3><span class="tag">新</span>彭博把GB300写成抵押；150.49没有把12月1日改写</h3>
+      <p class="why">为何重要：机柜在贷款文件里，不是已经写进起诉书的走私既遂。12月1日仍是国会的表。</p>
+      <div class="summary"><p>彭博：上海长三角项目出现GB300 NVL72机柜与GB200服务器，朔曜以GB300向上海创新银行抵押约1,400万美元贷款。序列号可追溯技嘉。场地与Alice Huang / Megaspeed / 康伟关联；无证据显示Megaspeed直接转运。12月1日众院闭门约谈、2日特特、3日参院银行未改写。英伟达仍150.49美元。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang">Bloomberg / 上海场地出现Blackwell</a></li>
+        <li><a href="https://www.investing.com/news/stock-market-news/nvidia-blackwell-chips-found-in-shanghai-data-center-tied-to-alice-huang-5053414">Investing.com / GB300抵押、技嘉序列号</a></li>
+        <li><a href="https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions">NPR / 黄仁勋下周国会日程</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="politics"><h2 class="section-title">政治</h2>
+    <article class="card"><h3><span class="tag">新</span>国民党11、民进党10；743万没有把核电马上写成重启</h3>
+      <p class="why">为何重要：席次不是中央政权。公投通过给了重新审视非核家园的民意，没有自动废法、也没有批准任何反应堆重新并网。</p>
+      <div class="summary"><p>九合一非正式结果：国民党11、民进党10、无党籍1。六都3–3；台中何欣纯击败江启臣。云林差173票、花莲差357票料申请验票。核公投同意7,434,677、不同意4,557,768，占选举权人37.17%，投票率62.79%。行政院称尊重，核安/核废/社会共识三原则仍在。中选会12月4日审定公告。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://focustaiwan.tw/politics/202611285002">中央社 / 九合一非正式结果</a></li>
+        <li><a href="https://www.taiwannews.com.tw/news/6482209">台湾英文新闻 / 国民党11、民进党10</a></li>
+        <li><a href="https://udn.com/news/story/125076/9908449">联合报 / 公投同意743万</a></li>
+        <li><a href="https://focustaiwan.tw/politics/202611280030">中央社 / 核公投不自动重启</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">新</span>泽连斯基把「朋友」写成奇怪；爱国者写成延误，不是已经到货</h3>
+      <p class="why">为何重要：朋友是特朗普的嘴，不是停火已经签字。延误是拦截弹，不是维持包已经把F-16飞起来。</p>
+      <div class="summary"><p>泽连斯基BBC称特朗普称普京「我的朋友」奇怪，美方对俄施压不够、中东占用注意力，爱国者拦截弹延误「就是人命」。会谈料12月再开。叙比哈称黑海停火方案已交、等俄方答复。欧盟450亿欧元贷款仍待12月17–18日。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.bbc.com/news/articles/c820q9wgrpyyo">BBC / 泽连斯基访谈</a></li>
+        <li><a href="https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d">AP / 施压普京</a></li>
+        <li><a href="https://english.news.cn/20261128/29f387bb6551413896cc510fc3c37310/c.html">新华社 / 叙比哈黑海停火方案</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="watch"><h2 class="section-title">后续关注</h2><ol class="bullets">
+    <li><strong>周一亚太开盘 vs 周五收盘58,711 / 39,308 / 7,297 / 英伟达150.49</strong> — FedWatch约97%。PCE 3.8%/核心3.3%。GDP第二次估算4.3%。美期货周日18:00 ET才开。</li>
+    <li><strong>乌克兰28–29日官方08:00窗口 vs 基辅白天基础设施 vs F-16维持包 vs Merkury报复</strong> — 27–28日已是162机、10死55伤。Blysk仍是试验。</li>
+    <li><strong>OPEC+周日约21:00上海与十二月FOMC；USTR意见截止2027年1月5日</strong> — 布伦特95.44。欧盟450亿推迟到12月17–18日。中国20%仍是拟议。</li>
+    <li><strong>霍尔木兹六艘失能 vs 哈塔米继续关 vs 吉赞1死 vs 胡塞机场声称 vs 科威特伊朗造 vs 七条</strong> — 开峡没有被写成已经开。亚丁仍约60公里。</li>
+    <li><strong>台海28–29日官方06:00窗口、中选会12月4日审定、黄仁勋12月1日国会作证</strong> — 27–28日已是33机/8舰/4船、月累计300/254。标普90天CreditWatch。阿拉斯加选举争议至12月3日。</li>
+  </ol></section>
+  <footer class="footer">
+    <p>全球要闻简报 · 每日两期（早报 / 晚报）· 自动生成于 2026-11-29 07:40 CST</p>
+  </footer>
+</main>
+<a id="top-btn" href="#top" aria-label="回到顶部">↑</a>
+</body>
+</html>
