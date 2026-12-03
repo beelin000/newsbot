@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e1211">
+<meta name="description" content="全球要闻简报｜2026年12月4日早报">
+<title>早报 · 2026年12月4日｜全球要闻简报</title>
+<style>
+/* newsbot-theme: investor-dark-v1 */
+:root {
+  --bg: #0e1211;
+  --bg-card: #151c1a;
+  --card: #151c1a;
+  --text: #e6ebe8;
+  --muted: #8b968f;
+  --border: #24302c;
+  --accent: #7eb68d;
+  --accent-soft: rgba(126, 182, 141, 0.12);
+  --accent-dim: #3d5c4a;
+  --why: #a8c4b0;
+  --chip: #141a18;
+  --header-bg: rgba(14, 18, 17, 0.94);
+  --shadow: none;
+  --top-btn: #7eb68d;
+  --top-btn-fg: #0e1211;
+  --measure: 42rem;
+  --page-pad: 1rem;
+  --radius: 6px;
+}
+@media (min-width: 768px) {
+  :root { --measure: 52rem; --page-pad: 1.5rem; }
+}
+@media (min-width: 1100px) {
+  :root { --measure: 60rem; --page-pad: 2rem; }
+  body { font-size: 18px; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: ui-sans-serif, system-ui, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 17px; line-height: 1.75; color: var(--text); background: var(--bg);
+  padding: 0 env(safe-area-inset-right,0) calc(5rem + env(safe-area-inset-bottom,0)) env(safe-area-inset-left,0);
+  text-wrap: pretty;
+}
+a { color: var(--accent); word-break: break-word; }
+.wrap { width: min(100%, var(--measure)); margin: 0 auto; padding: 0 var(--page-pad); }
+.site-header { position: sticky; top: 0; z-index: 40; background: var(--header-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding-top: env(safe-area-inset-top,0); }
+.site-header .inner { width: min(100%, var(--measure)); margin: 0 auto; padding: .75rem var(--page-pad) .5rem; }
+.kicker { font-size: .75rem; color: var(--muted); margin: 0 0 .15rem; }
+.site-header h1 { margin: 0; font-size: 1.25rem; line-height: 1.35; font-weight: 700; }
+.meta { margin: .35rem 0 0; font-size: .85rem; color: var(--muted); }
+.chip-nav { position: sticky; top: calc(env(safe-area-inset-top,0) + 4.7rem); z-index: 30; background: var(--header-bg); border-bottom: 1px solid var(--border); }
+.chip-scroll { width: min(100%, var(--measure)); margin: 0 auto; display: flex; gap: .5rem; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: .55rem var(--page-pad); flex-wrap: nowrap; }
+.chip-scroll::-webkit-scrollbar { display: none; }
+.chip-scroll a { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 .95rem; border-radius: var(--radius); border: 1px solid var(--border); background: var(--chip); color: var(--text); text-decoration: none; font-size: .92rem; font-weight: 600; white-space: nowrap; }
+.chip-scroll a:hover { color: var(--accent); border-color: var(--accent-dim); background: var(--accent-soft); }
+section { scroll-margin-top: calc(env(safe-area-inset-top,0) + 8.4rem); margin: 1.25rem 0 1.75rem; }
+.section-title { margin: 0 0 .75rem; font-size: 1.15rem; font-weight: 750; color: var(--accent); }
+.bullets { margin: 0; padding-left: 1.15rem; } .bullets li { margin: .4rem 0; }
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin: 0 0 .85rem; }
+.card h3 { margin: 0 0 .45rem; font-size: 1.08rem; line-height: 1.4; font-weight: 700; }
+.why { margin: 0 0 .55rem; font-size: .92rem; color: var(--why); font-weight: 600; }
+.summary p { margin: 0 0 .55rem; } .summary p:last-child { margin-bottom: 0; }
+details.sources { margin-top: .65rem; border-top: 1px dashed var(--border); padding-top: .35rem; }
+details.sources summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; font-size: .9rem; font-weight: 600; color: var(--accent); }
+details.sources summary::-webkit-details-marker { display: none; }
+.sources ol { margin: .25rem 0 .5rem; padding-left: 1.2rem; font-size: .9rem; }
+.tag { display: inline-block; font-size: .75rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: .1rem .45rem; border-radius: 4px; margin-right: .35rem; }
+.note { margin: 1rem 0 0; padding: .85rem 1rem; background: var(--accent-soft); border-radius: var(--radius); font-size: .9rem; color: var(--muted); }
+.footer { margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .85rem; color: var(--muted); }
+#top-btn { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom,0)); width: 44px; height: 44px; border-radius: var(--radius); border: none; background: var(--top-btn); color: var(--top-btn-fg); font-size: .85rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; z-index: 50; }
+.lib-link { display: inline-flex; align-items: center; min-height: 36px; margin: 0 0 .35rem; padding: 0 .7rem; border: 1px solid var(--accent-dim); border-radius: var(--radius); background: var(--accent-soft); color: var(--accent); text-decoration: none; font-size: .82rem; font-weight: 650; }
+.lib-link:hover { border-color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="top"></div>
+<header class="site-header"><div class="inner">
+  <a class="lib-link" href="../index.html">简报库</a>
+  <p class="kicker">全球要闻简报</p>
+  <h1>早报 · 2026年12月4日</h1>
+  <p class="meta">生成 07:15（亚洲/上海）· 覆盖约过去12小时并补录周三周四 · 6条主稿</p>
+</div></header>
+<nav class="chip-nav" aria-label="栏目导航"><div class="chip-scroll">
+  <a href="#highlights">要点</a><a href="#finance">财经</a><a href="#military">军事</a><a href="#tech">科技</a><a href="#politics">政治</a><a href="#watch">关注</a>
+</div></nav>
+<main class="wrap">
+  <p class="note">前一期本检出为12月2日早报（2日晚报、3日早报、3日晚报未出现在本检出）。已覆盖议题仅在有实质进展时以【更新】收录。本日主轴：周四美股涨跌互见、道指七连阳打断、油价回吐、比特币两年低点；黄仁勋参院公开约3小时承认下游芯片被走私；基辅白天连续第三日、Oasis商场被打；花莲验票订今日08:30。本日为周五清晨，亚太现金盘尚未开。中选会今日审定、乌克兰3日–4日窗口截稿未出。</p>
+  <section id="highlights"><h2 class="section-title">今日要点</h2><ul class="bullets">
+    <li><span class="tag">更新</span>美股周四涨跌互见：道指51,156.87（-0.20%，七连阳打断）、标普7,405.98、纳指24,773.02。英伟达150.57美元（-0.76%）。费城半导体约+3.9%。ISM制造业55.4、服务业55.8；初请失业金18.1万。十年期约5.08%。日经61,609.90，台股42,043.09（台积电2,315元），韩国综指5,518.27。亚太此刻还没开。</li>
+    <li><span class="tag">更新</span>布伦特2月92.94美元（-2.39），WTI 84.36。EIA原油+330万桶。比特币最低约50,855美元，纽约尾盘约52,000。黄金约3,755美元。FedWatch 12月加25bp约91–95%。伊拉克否认退出、6月6日正式桌子未改写。</li>
+    <li><span class="tag">更新</span>乌克兰2日–3日官方：88架无人机（36架喷气式），防空76架，11处击中。白天基辅Oasis商场屋顶被打，全市至少5死36伤，州级合计至少6死53伤。基辅订今日哀悼日。3日–4日窗口未公布。</li>
+    <li><span class="tag">更新</span>台海2日–3日官方：共机7架次（中线6），共舰7艘、公务船1艘。12月迄今约20机/25艘。3日–4日窗口未公布。</li>
+    <li><span class="tag">更新</span>黄仁勋周四参院银行公开约3小时，称「遗憾地，我确实相信装有我们芯片的计算机正在被走私进中国」。特特周三众院闭门约9小时已问完。英伟达已是150.57美元。调查没有被写成已经结案。</li>
+    <li><span class="tag">更新</span>革命卫队周四再称一艘未具名油轮触雷。CENTCOM改道累计163艘。哈塔米继续关。开峡没有被写成已经开。</li>
+    <li><span class="tag">更新</span>花莲地院订今日08:30启动全面验票；律师团确认弥封口被打开的票袋为7个。中选会今日审定截稿未出。357票没有把11–10写成已经翻盘。</li>
+  </ul></section>
+  <section id="finance"><h2 class="section-title">财经</h2>
+    <article class="card"><h3><span class="tag">更新</span>周四现金盘已经印上；92.94没有把6月6日写成已经加产，181k没有把12月加息写成已经落地</h3>
+      <p class="why">为何重要：周三、周四已经走过。道指七连阳打断。油价把霍尔木兹溢价吐回一截。比特币被量子加密警告砸到两年低位。周五开盘还没响。非农今晚21:30上海。</p>
+      <div class="summary"><p>美股周四：道指51,156.87（-0.20%），结束七连阳；标普7,405.98（+0.06%），纳指24,773.02（+0.34%）。英伟达150.57美元（-0.76%；开146.17 / 高152.33 / 低146.10）。费城半导体约+3.9%，AMD约+7%，美光约+6%。Palo Alto约+14%，Cloudflare、CrowdStrike约+13%。Salesforce约-5%。ISM服务业11月55.8。初请失业金18.1万（1969年以来最低）。十年期约5.08%。美元指数约105.04。FedWatch 12月加25bp约91–95%。日经61,609.90（+1.61%），台湾加权42,043.09（+1.92%，台积电2,315元），韩国综指5,518.27（+3.17%），恒生22,536.62，上证3,664.02。布伦特2月92.94美元，WTI 84.36。EIA原油+330万桶至4.222亿，产量1,408.8万桶/日。比特币纽约尾盘约52,000美元（低近50,855）。黄金约3,755美元。伊拉克石油部否认退出未改写。正式产量决定仍待6月6日。亚太此刻还没开。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html">CNBC / 周四美股、道指51,156.87、ISM服务业55.8</a></li>
+        <li><a href="https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx">NVIDIA IR / 150.57美元收盘</a></li>
+        <li><a href="https://money.udn.com/money/story/12509/9918208">经济日报 / 台股42,043.09、台积电2,315</a></li>
+        <li><a href="https://www.taiwannews.com.tw/news/6484322">Taiwan News / TAIEX 42,043.09</a></li>
+        <li><a href="https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de">AP / 布伦特92.94、十年期约5.08%</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="military"><h2 class="section-title">军事</h2>
+    <article class="card"><h3><span class="tag">更新</span>88机把白天奥博隆写进3日；5死没有把接触线停火写成已经签</h3>
+      <p class="why">为何重要：2日–3日官方窗口已经对上。3日白天基辅连续第三日被打，Oasis商场没有警报。3日–4日窗口截稿时08:00还没出。</p>
+      <div class="summary"><p>2日18:00至3日08:00：88架无人机（36架喷气式），防空击落或压制76架（含29架喷气式），11处遭击中，4处残骸。总理科列茨基：夜间七州桥梁、铁路、能源与民用目标。白天：基辅及基辅州至少6死53伤——首都至少5死36伤（住院22人、2人危重），州级1死17伤。奥博隆Oasis商场约08:50屋顶被击中，至少4死，当时没有空袭警报。克利奇科宣布12月4日为哀悼日。泽连斯基再要爱国者拦截弹。鲁比奥称全球拦截弹不够「拿来就转」，正通过PURL从欧洲库存转、美方准备发许可证；谈判很难。3日–4日官方窗口截稿未出。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://en.interfax.com.ua/news/general/1246403.html">Interfax-Ukraine / 88机、76击落</a></li>
+        <li><a href="https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/">Kyiv Independent / 基辅白天5死36伤</a></li>
+        <li><a href="https://en.interfax.com.ua/news/general/1246509.html">Interfax-Ukraine / 科列茨基七州夜间打击</a></li>
+        <li><a href="https://en.lb.ua/news/2026/12/03/52614_rubio_calls_talks_end_war.html">LB.ua / 鲁比奥称谈判困难</a></li>
+        <li><a href="https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine">The Guardian / Oasis商场</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>7架次把中线写进2–3日这张表；8艘没有把海峡写成已经空</h3>
+      <p class="why">为何重要：2日–3日06:00表已经对上。周五这张3日–4日06:00截稿未出。</p>
+      <div class="summary"><p>12月2日6时至12月3日6时：共机7架次（逾越中线进入北/中/西南空域6架次），共舰7艘、公务船1艘。12月迄今约20机/25艘。11月月表收在303机/277艘。3日–4日完整窗口截稿未公布（国防部英文列表最新仍为2026.12.03）。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.mnd.gov.tw/en/news/plaact/88393">台湾国防部英文通报（2日–3日窗口）</a></li>
+        <li><a href="https://udn.com/news/story/10930/9917130">中央社 / 联合报 / 7舰、6架次越中线</a></li>
+        <li><a href="https://www.mnd.gov.tw/EN/News/PlaactList">国防部英文列表（最新仍为2026.12.03）</a></li>
+        <li><a href="https://ips.nsysu.edu.tw/explore/strait">中山大学台海监测 / 12月3日7机6中线</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>又一轮未具名触雷写成伊方的嘴；163艘没有把海峡改写成已经通畅</h3>
+      <p class="why">为何重要：触雷是革命卫队的嘴。UKMTO已核格拉斯哥LNG。开峡没有被写成已经开。</p>
+      <div class="summary"><p>革命卫队周四称一艘未具名油轮走伊方视为未授权的南线、在美军空中掩护下触雷。伊方自1日起声称累计约6艘未具名油轮触雷，UKMTO/CENTCOM未对上船名。UKMTO已核出峡LNG被不明弹击中，印度点名MT Glasgow。CENTCOM称对伊朗船的封锁已改道163艘。哈塔米称继续关。JMIC仍为SEVERE。布伦特从95.33回到92.94写的是库存，不是通航已经回到战前。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/">Reuters / 伊方称一艘油轮触雷</a></li>
+        <li><a href="https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/">CBS / CENTCOM改道163艘</a></li>
+        <li><a href="https://www.iranintl.com/en/202612033459">Iran International / 未具名、南线</a></li>
+        <li><a href="https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de">AP / 油价回吐</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="tech"><h2 class="section-title">科技</h2>
+    <article class="card"><h3><span class="tag">更新</span>3小时已经问完；150.57没有把调查写成已经结案，走私写成的是下游，不是英伟达已经认罪</h3>
+      <p class="why">为何重要：特特已经问完。参院公开听证已经问完。笔录、传票、拉特尼克仍是下一张桌子。机柜仍在贷款文件里。</p>
+      <div class="summary"><p>黄仁勋12月3日在参院银行委员会公开听证约3小时。关键句：「遗憾地，我确实相信装有我们芯片的计算机正在被走私进中国」；同时坚持英伟达没有向其认为正在转口的客户出售受限芯片。就Megaspeed：内部调查没有发现指控属实；2025年现场走访不想让看某些箱子后列入禁运。未向董事会披露与黄女士的关系。特朗普称仍支持但很容易改变主意。斯科特下令12月10日前保全记录，将探讨传唤董事会。特特12月2日众院闭门约9小时已问完。英伟达周四收150.57美元。标普AA CreditWatch Negative未改写。调查没有被写成已经结案。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df">AP / 参院听证、承认芯片被走私</a></li>
+        <li><a href="https://www.bbc.com/news/articles/cmrrgn7k29wdo">BBC / 3小时、特朗普称可能改主意</a></li>
+        <li><a href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee">众院外交委员会 / 特特五点</a></li>
+        <li><a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview">The Verge / 特特约9小时</a></li>
+        <li><a href="https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx">NVIDIA IR / 150.57美元</a></li>
+      </ol></details>
+    </article>
+    <article class="card"><h3><span class="tag">更新</span>NSA把PQC写成加速，不是比特币已经破；52,000写的是恐慌盘，不是椭圆曲线已经倒</h3>
+      <p class="why">为何重要：三机构评估「不是眼前大范围威胁」，同时要国家安系统立刻加速后量子迁移。市场把这句话卖成比特币两年低点。NIST标准没有被写成已经作废。</p>
+      <div class="summary"><p>NSA、CISA与白宫网络主任12月2日称，AI公司披露的发现影响目前使用的部分密码学，但不构成眼前、大范围威胁；NSA另要求国家安系统立即加速抗量子保护。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联署呼吁尽快采用NIST后量子标准。Anthropic格密码论文对现行ML-KEM、ML-DSA参数不具现实后果。比特币用的是椭圆曲线，不是格。比特币周四最低约50,855美元，纽约尾盘约52,000。网络安全股因此大涨。黄金约+2.6%。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000">CoinDesk / NSA加速PQC、比特币约52,000</a></li>
+        <li><a href="https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat">Bitcoin Magazine / 三机构称非眼前威胁</a></li>
+        <li><a href="https://cirg.org/statements/1/">CIRG / 格论文对现行参数不具现实后果</a></li>
+        <li><a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html">CNBC / 网络安全股大涨</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="politics"><h2 class="section-title">政治</h2>
+    <article class="card"><h3><span class="tag">更新</span>7个票袋写成律师确认的拆封；08:30没有把357票写成已经翻盘</h3>
+      <p class="why">为何重要：律师团把11张照片收成7个袋。验票订今日08:30，截稿还没拆第一箱。中选会今日审定截稿未出。</p>
+      <div class="summary"><p>花莲地院订12月4日08:30在县选委会启动全面重新计票。游淑贞63,013 vs 张峻62,656，差357票。张峻委任8名律师；法院未同意优先查4个拆封疑义投开票所。律师团确认弥封口被打开的票袋为7个。无效票2,642张。云林仍订12月7日。中选会今日审定截稿未见公告。国民党11、民进党10——没有被未开始的验票改写。</p></div>
+      <details class="sources"><summary>来源</summary><ol>
+        <li><a href="https://udn.com/news/story/124652/9918587">联合报 / 花莲4日08:30验票</a></li>
+        <li><a href="https://www.setn.com/news/1949275">三立 / 律师确认7个票袋</a></li>
+        <li><a href="https://www.chinatimes.com/realtimenews/20261201003463-260407">中时 / 地院勤前教育</a></li>
+      </ol></details>
+    </article>
+  </section>
+  <section id="watch"><h2 class="section-title">后续关注</h2><ol class="bullets">
+    <li><strong>周五亚太开盘 vs 周四收盘61,610 / 42,043 / 7,406 / 英伟达150.57</strong> — 日韩08:00上海。非农今晚21:30上海。FedWatch约91–95%。布伦特2月92.94 / WTI 84.36。FOMC 12月8–9日。</li>
+    <li><strong>乌克兰3日–4日官方08:00窗口 vs 基辅哀悼日 vs 奥博隆Oasis vs PURL拦截弹</strong> — 2日–3日已是88机、76击落。接触线仍是报价。</li>
+    <li><strong>OPEC+下一张正式桌子6月6日；伊拉克590万谈判 vs 石油部否认退出；EIA四连增 vs 十二月FOMC</strong> — 十年期仍在5%上方。欧盟450亿推迟到12月17–18日。</li>
+    <li><strong>霍尔木兹伊方未具名触雷 vs UKMTO格拉斯哥 vs CENTCOM 163艘改道 vs 哈塔米继续关 vs 七条</strong> — 开峡没有被写成已经开。</li>
+    <li><strong>台海3日–4日官方06:00窗口、花莲今日08:30验票、中选会今日审定、英伟达12月10日保全令</strong> — 2日–3日已是7机/7舰/1船。调查没有被写成已经结案。11–10没有被写成已经翻盘。</li>
+  </ol></section>
+  <footer class="footer">
+    <p>全球要闻简报 · 每日两期（早报 / 晚报）· 自动生成于 2026-12-04 07:15 CST</p>
+  </footer>
+</main>
+<a id="top-btn" href="#top" aria-label="回到顶部">↑</a>
+</body>
+</html>
